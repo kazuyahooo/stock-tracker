@@ -1,258 +1,258 @@
 {
-  "lastUpdated": "2026-12-09",
-  "note": "12/09(週三)執行:環境搜尋本次僅取得過時快取(多為2025年或12/07前的資料),無法獨立確認12/08個別ETF收盤、12/09大盤與個股收盤,故全數沿用上次已確定收盤、持倉價與損益均與12/08版相同。已確認之2026年錨點:加權指數12/07收38,886.28(-5.07%、失守39,000)、12/08約收38,976.81(近平盤、台積電收2,130);美股NVDA 12/01收156.67、12/03收150.57、12/04收138.81(-7.81%),與既有12/07確定收盤(NVDA 130.87等)一致。交易庫自12/03 VOO清倉後無新成交,持倉18檔不變。個股新聞依分級規則:本日無可確認之大波動、且各檔上版新聞距今皆未滿7天,故沿用上一版;大盤則更新為本次執行之資料狀態說明。彙總維持:台股9檔總市值約416.0萬、未實現+43.3萬(+11.61%);美股9檔總市值約30,139美元、未實現-5,723美元(-15.96%)。",
+  "lastUpdated": "2026-12-10",
+  "note": "12/10(週四)執行。台股大盤12/10收38,880.12(+246.83、+0.64%),開高走低、台積電除息7元秒填息後收黑(2,110)。多數台股ETF已取得12/10收盤;0050/006208/00631L於鎖定站僅確認至12/09收盤、2891僅確認至12/08收盤,各檔priceDate已標示。美股採最近完成之12/09收盤:12/9晶片股大反彈(MU +11.1%、AMD +4.5%、NVDA +2.3%),惟GOOGL、MSFT、TSLA走弱。交易庫自12/03 VOO清倉後無新成交,持倉18檔不變。彙總:台股9檔總市值約412.0萬、未實現+39.3萬(+10.54%);美股9檔總市值約30,186美元、未實現-5,676美元(-15.83%)。",
   "holdings": [
     {
       "ticker": "0050",
       "market": "台股",
       "qty": 3988.0,
       "avgCost": 90.4669,
-      "currentPrice": 91.65,
-      "priceDate": "2026-12-07",
+      "currentPrice": 90.45,
+      "priceDate": "2026-12-09",
       "totalInvested": 360782.01,
-      "marketValue": 365500.2,
-      "unrealizedPnL": 4718.19,
-      "pnlPct": 1.31,
+      "marketValue": 360714.6,
+      "unrealizedPnL": -67.41,
+      "pnlPct": -0.02,
       "flag": "繼續持有",
-      "notes": "元大台灣50核心;3988股均價90.47(含12/01加碼61股@97.65)。價沿用12/07確定收盤91.65(12/08、12/09個別收盤未能獨立確認)。成分股定審改納台塑(1301)、刪京元電,12/19生效;已於2025/6完成1拆4"
+      "notes": "元大台灣50核心;3988股均價90.47。價採12/09確定收盤90.45(多來源);12/10大盤+0.64%、個別收盤未於鎖定站確認。1拆4已於2025/6完成;成分股定審改納台塑(1301)、刪京元電,12/19生效"
     },
     {
       "ticker": "006208",
       "market": "台股",
       "qty": 3162.0,
       "avgCost": 107.27,
-      "currentPrice": 206.7,
-      "priceDate": "2026-12-07",
+      "currentPrice": 203.1,
+      "priceDate": "2026-12-09",
       "totalInvested": 339187.74,
-      "marketValue": 653585.4,
-      "unrealizedPnL": 314397.66,
-      "pnlPct": 92.69,
+      "marketValue": 642202.2,
+      "unrealizedPnL": 303014.46,
+      "pnlPct": 89.33,
       "flag": "繼續持有",
-      "notes": "富邦台50;3162股均價107.27;追蹤臺灣50指數。價沿用12/07收206.70(12/08、12/09未確認)。換股納台塑(1301)刪京元電;1拆7~8分割案12/18受益人會議表決,通過後一張約3萬元"
+      "notes": "富邦台50(追蹤臺灣50);3162股均價107.27。價採12/09收203.10(-1.31%);12/10 twse顯示一日約+1.36%。11/17已除息3.88元、12/10發放;1拆7~8分割案12/18受益人會議表決、通過後一張約3萬元"
     },
     {
       "ticker": "00631L",
       "market": "台股",
       "qty": 20500.0,
       "avgCost": 37.1429,
-      "currentPrice": 24.7,
-      "priceDate": "2026-12-07",
+      "currentPrice": 24.15,
+      "priceDate": "2026-12-09",
       "totalInvested": 761430.0,
-      "marketValue": 506350.0,
-      "unrealizedPnL": -255080.0,
-      "pnlPct": -33.5,
+      "marketValue": 495075.0,
+      "unrealizedPnL": -266355.0,
+      "pnlPct": -34.98,
       "flag": "觀察中",
-      "notes": "元大台灣50正2(2x槓桿);20500股均價37.14;價沿用12/07收24.70(12/08、12/09未確認)。前波大盤重挫(12/04 -2.57%、12/07 -5.07%)後12/08近平盤。高波動大部位、帳面約-33.5%,嚴控風險續觀察"
+      "notes": "元大台灣50正2(2x槓桿);20500股均價37.14。價採12/09收24.15(-2.15%、連4跌);12/10大盤反彈+0.64%、個別收盤未於鎖定站確認。帳面約-35%、高波動大部位,嚴控風險續觀察"
     },
     {
       "ticker": "00919",
       "market": "台股",
       "qty": 4956.0,
       "avgCost": 22.32,
-      "currentPrice": 27.19,
-      "priceDate": "2026-12-07",
+      "currentPrice": 27.31,
+      "priceDate": "2026-12-10",
       "totalInvested": 110617.92,
-      "marketValue": 134753.64,
-      "unrealizedPnL": 24135.72,
-      "pnlPct": 21.82,
+      "marketValue": 135348.36,
+      "unrealizedPnL": 24730.44,
+      "pnlPct": 22.36,
       "flag": "繼續持有",
-      "notes": "群益台灣精選高息ETF;4956股均價22.32;價沿用12/07收27.19。高息型無特別事件、沿用大盤新聞。除息日12/16(最後買進日12/15)、估年化配息率逾17%"
+      "notes": "群益台灣精選高息;4956股均價22.32。價採12/10收27.31(+0.66%)。高息型沿用大盤新聞。除息日12/16(最後買進日12/15)、本次預估配1.25元、年化逾17%"
     },
     {
       "ticker": "009816",
       "market": "台股",
       "qty": 51889.0,
       "avgCost": 14.8198,
-      "currentPrice": 13.48,
-      "priceDate": "2026-12-07",
+      "currentPrice": 13.42,
+      "priceDate": "2026-12-10",
       "totalInvested": 768983.94,
-      "marketValue": 699463.72,
-      "unrealizedPnL": -69520.22,
-      "pnlPct": -9.04,
+      "marketValue": 696350.38,
+      "unrealizedPnL": -72633.56,
+      "pnlPct": -9.45,
       "flag": "繼續持有",
-      "notes": "凱基台灣TOP50不配息(百萬受益人人氣ETF);51889股均價14.82;追蹤大盤;價沿用12/07收13.48(12/08、12/09未確認);規模約2000億"
+      "notes": "凱基台灣TOP50(不配息、百萬受益人);51889股均價14.82;追蹤大盤。價採12/10收13.42(+0.83%);規模約2000億"
     },
     {
       "ticker": "00981A",
       "market": "台股",
       "qty": 14082.0,
       "avgCost": 30.5965,
-      "currentPrice": 21.3,
-      "priceDate": "2026-12-07",
+      "currentPrice": 21.58,
+      "priceDate": "2026-12-10",
       "totalInvested": 430860.24,
-      "marketValue": 299946.6,
-      "unrealizedPnL": -130913.64,
-      "pnlPct": -30.38,
+      "marketValue": 303889.56,
+      "unrealizedPnL": -126970.68,
+      "pnlPct": -29.47,
       "flag": "觀察中",
-      "notes": "統一台股增長主動式ETF(規模逾2900億、人氣最高主動式ETF);14082股均價30.60;價沿用12/07收21.30(12/08、12/09未確認);重壓AI/被動元件、跌幅常大於大盤,帳面約-30%。12月除息0.47元;曾爆違約交割、高波動,續觀察"
+      "notes": "統一台股增長主動式ETF(規模約2574億、人氣最高主動式ETF);14082股均價30.60。價採12/10收21.58(+2.47%、主動式漲幅冠軍、盤中一度+4%)。重壓AI/被動元件、跌幅常大於大盤,帳面約-29%。12/16除息0.47元(最後買進12/15);曾爆違約交割、高波動,續觀察"
     },
     {
       "ticker": "2327",
       "market": "台股",
       "qty": 48.0,
       "avgCost": 855.4167,
-      "currentPrice": 384.0,
-      "priceDate": "2026-12-04",
+      "currentPrice": 367.5,
+      "priceDate": "2026-12-10",
       "totalInvested": 41060.0,
-      "marketValue": 18432.0,
-      "unrealizedPnL": -22628.0,
-      "pnlPct": -55.11,
+      "marketValue": 17640.0,
+      "unrealizedPnL": -23420.0,
+      "pnlPct": -57.04,
       "flag": "觀察中",
-      "notes": "國巨*;48股均價855.42;價沿用12/04收384.0(12/07~12/09確定收盤未取得、被動元件股近日波動大)。Q3 EPS 5.83創高、AI占比約19.8%;12/9參加凱基投資論壇法說。48股小部位、帳面約-55%"
+      "notes": "國巨*;48股均價855.42。價採12/10收367.50(+3.23%、跌深反彈);11月營收年增約47%。Q3 EPS 5.83創高、AI占比約19.8%、鉭電容為最大產品線、本益比約21倍。48股小部位、帳面約-57%,續觀察"
     },
     {
       "ticker": "2330",
       "market": "台股",
       "qty": 675.0,
       "avgCost": 1303.7041,
-      "currentPrice": 2130.0,
-      "priceDate": "2026-12-08",
+      "currentPrice": 2110.0,
+      "priceDate": "2026-12-10",
       "totalInvested": 880000.28,
-      "marketValue": 1437750.0,
-      "unrealizedPnL": 557749.72,
-      "pnlPct": 63.38,
+      "marketValue": 1424250.0,
+      "unrealizedPnL": 544249.72,
+      "pnlPct": 61.85,
       "flag": "繼續持有",
-      "notes": "台積電最大部位;675股均價1303.70。價沿用12/08確定收盤2,130(-10元、-0.47%、相對大盤抗跌);12/09收盤未能獨立確認。ADR 12/7重挫4.91%至340.80。仍為投組最大獲利來源、帳面約+63%。美銀維持買進目標3,260;N2擴產、擬赴美設第二座先進廠"
+      "notes": "台積電最大部位;675股均價1303.70。價採12/10收2,110(除息7元、秒填息後翻黑、除息參考價約2,113)。ADR 12/8收337.64美元(-0.93%)。仍為投組最大獲利來源、帳面約+62%。美銀維持買進目標3,260;N2擴產、擬赴美設第二座先進廠"
     },
     {
       "ticker": "2891",
       "market": "台股",
       "qty": 726.0,
       "avgCost": 47.6328,
-      "currentPrice": 61.5,
-      "priceDate": "2026-12-07",
+      "currentPrice": 61.7,
+      "priceDate": "2026-12-08",
       "totalInvested": 34581.4,
-      "marketValue": 44649.0,
-      "unrealizedPnL": 10067.6,
-      "pnlPct": 29.11,
+      "marketValue": 44794.2,
+      "unrealizedPnL": 10212.8,
+      "pnlPct": 29.53,
       "flag": "繼續持有",
-      "notes": "中信金;726股均價47.63;價沿用12/07收61.5。前10月稅後純益685.5億、加計FVOCI約1,488億;法人維持買進、目標價81元、估2027現金股利增至2.85元。台壽資安事件、中信銀授信資產轉讓(USD 10M予Cathay Bank)"
+      "notes": "中信金;726股均價47.63。價採12/08收61.7(12/09、12/10未於鎖定站確認);12/10媒體報導擬逾300億併購安泰銀、16日臨董會。前10月稅後純益685.5億;法人維持買進、目標價81元、估2027現金股利2.85元。帳面約+30%"
     },
     {
       "ticker": "AMD",
       "market": "美股",
       "qty": 3.0,
       "avgCost": 509.27,
-      "currentPrice": 451.14,
-      "priceDate": "2026-12-04",
+      "currentPrice": 437.85,
+      "priceDate": "2026-12-09",
       "totalInvested": 1527.81,
-      "marketValue": 1353.42,
-      "unrealizedPnL": -174.39,
-      "pnlPct": -11.41,
+      "marketValue": 1313.55,
+      "unrealizedPnL": -214.26,
+      "pnlPct": -14.02,
       "flag": "繼續持有",
-      "notes": "超微;3股均價509.27;價沿用12/04收451.14(12/07費半-3.96%、晶片股續弱,實際恐更低)。CFO稱2027全公司營收估增逾80%、伺服器營收倍增。共識多為買進"
+      "notes": "超微;3股均價509.27。價採12/09收437.85(+4.51%、晶片股反彈);前一日宣布Mark Papermaster任總裁。Q3營收134億美元(+45%)、估Q4+66%。共識Strong Buy。帳面約-14%"
     },
     {
       "ticker": "ASTS",
       "market": "美股",
       "qty": 12.0,
       "avgCost": 87.36,
-      "currentPrice": 30.39,
-      "priceDate": "2026-12-03",
+      "currentPrice": 26.92,
+      "priceDate": "2026-12-09",
       "totalInvested": 1048.32,
-      "marketValue": 364.68,
-      "unrealizedPnL": -683.64,
-      "pnlPct": -65.21,
+      "marketValue": 323.04,
+      "unrealizedPnL": -725.28,
+      "pnlPct": -69.19,
       "flag": "觀察中",
-      "notes": "AST SpaceMobile;12股均價87.36;價沿用12/03收30.39(12/07以後確定收盤未取得)。自12/15起規劃多次衛星發射(次世代BlueBird 6於印度)。高波動;共識Buy"
+      "notes": "AST SpaceMobile;12股均價87.36。價採12/09收26.92(-0.96%);Berenberg降評至持有、目標價92→30美元(發射風險、依賴停飛的New Glenn)。年初至今約-64%。12/15起規劃衛星發射。高波動、帳面約-69%,觀察中"
     },
     {
       "ticker": "GOOGL",
       "market": "美股",
       "qty": 10.43701,
       "avgCost": 353.3785,
-      "currentPrice": 287.75,
-      "priceDate": "2026-12-07",
+      "currentPrice": 282.54,
+      "priceDate": "2026-12-09",
       "totalInvested": 3688.22,
-      "marketValue": 3003.25,
-      "unrealizedPnL": -684.97,
-      "pnlPct": -18.57,
+      "marketValue": 2948.88,
+      "unrealizedPnL": -739.34,
+      "pnlPct": -20.05,
       "flag": "繼續持有",
-      "notes": "Alphabet;10.44股均價353.38;價沿用12/07收287.75(+0.83%,於AI賣壓中相對抗跌);12/08後未確認。Gemini 3導入搜尋與雲端、自研TPU題材續發酵。每月定期定額5,000元。共識Strong Buy、均目標約400"
+      "notes": "Alphabet;10.44股均價353.38。價採12/09收282.54(-0.71%);12/9起Gemini企業版代理全球推出。每月定期定額5,000元。共識Strong Buy、均目標約393。帳面約-20%"
     },
     {
       "ticker": "MSFT",
       "market": "美股",
       "qty": 4.0,
       "avgCost": 384.94,
-      "currentPrice": 458.57,
-      "priceDate": "2026-12-07",
+      "currentPrice": 457.89,
+      "priceDate": "2026-12-09",
       "totalInvested": 1539.76,
-      "marketValue": 1834.28,
-      "unrealizedPnL": 294.52,
-      "pnlPct": 19.13,
+      "marketValue": 1831.56,
+      "unrealizedPnL": 291.8,
+      "pnlPct": 18.95,
       "flag": "繼續持有",
-      "notes": "微軟;4股均價384.94;價沿用12/07收458.57(+1.9%,於科技股回檔中相對抗跌);12/08後未確認。先前NSA示警AI恐威脅加密安全、歐盟擬將Azure列DMA守門人。共識Strong Buy、均目標約629"
+      "notes": "微軟;4股均價384.94。價採12/09收457.89(-3.98%、單日最大跌幅之一、因資安疑慮與歐盟Azure新規)。共識Strong Buy、均目標約637。帳面約+19%"
     },
     {
       "ticker": "MU",
       "market": "美股",
       "qty": 2.0,
       "avgCost": 910.08,
-      "currentPrice": 761.1,
-      "priceDate": "2026-12-03",
+      "currentPrice": 739.08,
+      "priceDate": "2026-12-09",
       "totalInvested": 1820.16,
-      "marketValue": 1522.2,
-      "unrealizedPnL": -297.96,
-      "pnlPct": -16.37,
+      "marketValue": 1478.16,
+      "unrealizedPnL": -342.0,
+      "pnlPct": -18.79,
       "flag": "繼續持有",
-      "notes": "美光;2股均價910.08;價沿用12/03收761.10——註:12/07當日約-6.73%、12/04亦約-6%,實際已明顯更低(12/07以後確定收盤未取得)。HBM/DRAM供給偏緊;12/17公布2027會計年度首季財報。共識Strong Buy"
+      "notes": "美光;2股均價910.08。價採12/09收739.08(+11.11%、CHIPS法案庫藏股限制到期、逾350億美元買回授權可動用)。12/17公布2027會計年度首季財報。HBM/DRAM供給偏緊。共識Strong Buy。帳面約-19%"
     },
     {
       "ticker": "NVDA",
       "market": "美股",
       "qty": 27.0,
       "avgCost": 173.1219,
-      "currentPrice": 130.87,
-      "priceDate": "2026-12-07",
+      "currentPrice": 132.82,
+      "priceDate": "2026-12-09",
       "totalInvested": 4674.29,
-      "marketValue": 3533.49,
-      "unrealizedPnL": -1140.8,
-      "pnlPct": -24.41,
+      "marketValue": 3586.14,
+      "unrealizedPnL": -1088.15,
+      "pnlPct": -23.28,
       "flag": "繼續持有",
-      "notes": "輝達;27股均價173.12;價沿用12/07收130.87(-5.72%);12/08後未確認。延遲Q3 10-Q並揭露內控重大缺失,UBS/花旗/Baird分別下調目標價至170/190/154;黃仁勳國會聽證+AI出口管制利空,較10月高點回落約45%。FY27 Q3基本面仍強。共識仍偏多;高波動"
+      "notes": "輝達;27股均價173.12。價採12/09收132.82(+2.28%、晶片股反彈);已壓線補交延遲的Q3 10-Q。先前因內控缺失、黃仁勳爭議、AI出口管制利空,較10月高點回落約45%。共識仍偏多;高波動。帳面約-23%"
     },
     {
       "ticker": "SPCX",
       "market": "美股",
       "qty": 60.0,
       "avgCost": 181.2612,
-      "currentPrice": 132.01,
-      "priceDate": "2026-12-04",
+      "currentPrice": 137.98,
+      "priceDate": "2026-12-09",
       "totalInvested": 10875.67,
-      "marketValue": 7920.6,
-      "unrealizedPnL": -2955.07,
-      "pnlPct": -27.17,
+      "marketValue": 8278.8,
+      "unrealizedPnL": -2596.87,
+      "pnlPct": -23.88,
       "flag": "觀察中",
-      "notes": "SpaceX;60股均價181.26;價沿用12/04收132.01——註:12/07 Tesla與SpaceX全股換股併購談判正式破局(估值未達共識),併購溢價題材消退、股價恐已回落(12/07以後確定收盤未取得);12/8 IPO鎖倉到期、最多約7.98億股解禁為賣壓。高波動;觀察中"
+      "notes": "SpaceX;60股均價181.26。價採12/09收137.98(+2.11%);180天IPO鎖倉12/8到期(約7.98億股解禁)後首個完整交易日、連兩日反彈。仍處熊市區間。高波動、帳面約-24%,觀察中"
     },
     {
       "ticker": "TSLA",
       "market": "美股",
       "qty": 4.0,
       "avgCost": 289.82,
-      "currentPrice": 368.12,
-      "priceDate": "2026-12-07",
+      "currentPrice": 349.02,
+      "priceDate": "2026-12-09",
       "totalInvested": 1159.28,
-      "marketValue": 1472.48,
-      "unrealizedPnL": 313.2,
-      "pnlPct": 27.02,
+      "marketValue": 1396.08,
+      "unrealizedPnL": 236.8,
+      "pnlPct": 20.43,
       "flag": "繼續持有",
-      "notes": "特斯拉;4股均價289.82;價沿用12/07收368.12(-10.36%,近期最大單日跌幅),因Tesla與SpaceX全股換股併購談判破局;12/08後未確認。帳面約+27%。共識多為持有、均目標約392"
+      "notes": "特斯拉;4股均價289.82。價採12/09收349.02(-4.30%、續因SpaceX併購破局與估值疑慮下跌)。帳面約+20%。共識多為持有/買進、均目標約410"
     },
     {
       "ticker": "VT",
       "market": "美股",
       "qty": 60.0,
       "avgCost": 158.8127,
-      "currentPrice": 152.25,
-      "priceDate": "2026-12-01",
+      "currentPrice": 150.5,
+      "priceDate": "2026-12-09",
       "totalInvested": 9528.76,
-      "marketValue": 9135.0,
-      "unrealizedPnL": -393.76,
-      "pnlPct": -4.13,
+      "marketValue": 9030.0,
+      "unrealizedPnL": -498.76,
+      "pnlPct": -5.23,
       "flag": "繼續持有",
-      "notes": "全球股市ETF;60股均價158.81;價沿用12/01收152.25(12/07 S&P -1.02%、全球股市回檔,實際略低、確定收盤未取得)。分散全球逾萬檔、費用率0.06%、長期核心配置"
+      "notes": "全球股市ETF;60股均價158.81。價採12/09收150.50(+0.24%)。分散全球逾萬檔、費用率0.06%、長期核心配置。帳面約-5%"
     }
   ],
   "realized": [
@@ -278,49 +278,113 @@
   "news": [
     {
       "ticker": "大盤",
-      "headline": "12/09執行:本日收盤未能獨立確認",
-      "summary": "本次自動執行(12/09)時,環境搜尋僅回傳過時快取(多為2025年封關或12/07前資料),無法獨立確認12/08個別ETF收盤與12/09大盤/個股收盤,故全數沿用上次已確定收盤,持倉價與損益與12/08版相同。已確認之2026錨點:加權指數12/07收38,886.28(-2,077.18點、-5.07%、失守39,000),12/08約收38,976.81(近平盤、台積電收2,130)。追蹤大盤之市值/槓桿ETF(0050/006208/00631L/009816/00981A/00919)共用此則。",
-      "date": "2026-12-08",
+      "headline": "台股12/10收38,880(+0.64%) 開高走低",
+      "summary": "台股12/10收38,880.12(+246.83、+0.64%),開高走低:早盤一度大漲967點站上39,600,尾盤台積電除息7元秒填息後翻黑、受月線反壓,漲幅收斂、失守39,000。成交5,825億,三大法人賣超74.92億(外資連5賣)。美股方面:Fed 12/9決議、輝達壓線補交延遲10-Q;晶片股12/9大反彈(美光+11%、超微+4.5%、輝達+2.3%)。追蹤大盤之市值/槓桿ETF(0050/006208/00631L/009816/00981A/00919)共用此則。",
+      "date": "2026-12-10",
       "sources": [
         {
-          "title": "台股重挫2,077.18點、失守39,000點(Win投資)",
-          "url": "https://winvest.tw/News/Detail/99533"
+          "title": "台股失守3萬9關 外資再砍82億、三大法人賣超74.92億(鉅亨)",
+          "url": "https://news.cnyes.com/news/id/6688178"
         },
         {
-          "title": "台股收盤 台積電跌10元 台股逆勢漲90點(Yahoo)",
-          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C10%E5%85%83-%E5%8F%B0%E8%82%A1%E9%80%86%E5%8B%A2%E6%BC%B290%E9%BB%9E-%E6%AB%83%E8%B2%B7%E4%B8%AD%E5%B0%8F%E8%82%A1%E7%94%A6%E9%86%92-054800700.html"
+          "title": "台股尾盤漲幅收斂!台積電收在2110元(PChome/NOWnews)",
+          "url": "https://news.pchome.com.tw/finance/nownews/20261210/index-79688148140097207003.html"
         }
       ]
     },
     {
       "ticker": "2330",
-      "headline": "台積電12/8收2,130 小跌10元(-0.47%)",
-      "summary": "台積電12/8開低走高,早盤一度探2,105元、終場收2,130(-10元、-0.47%),相對大盤抗跌;ADR於12/7重挫4.91%至340.80美元。12/09收盤未能獨立確認。帳面約+63%、仍為投組最大獲利來源。基本面未變(N2擴產、規劃赴美設第二座先進廠);美銀維持買進、目標價3,260元。",
-      "date": "2026-12-08",
+      "headline": "台積電12/10除息7元 秒填息後收黑2,110",
+      "summary": "台積電12/10進行除息(每股配7元、除息參考價約2,113元),早盤一度填息達陣、終場翻黑收2,110元,對加權指數影響約-55.5點。11月營收已公布(較10月回落)。ADR於12/8收337.64美元(-0.93%)。仍為投組最大獲利來源、帳面約+62%;基本面未變(N2擴產、擬赴美設第二座先進廠)。美銀維持買進、目標價3,260元。",
+      "date": "2026-12-10",
       "sources": [
         {
-          "title": "快訊/台股收漲90點 台積電跌10元至2130",
-          "url": "https://finance.ettoday.net/news/3285326"
+          "title": "台股尾盤漲幅收斂!台積電收在2110元(PChome/NOWnews)",
+          "url": "https://news.pchome.com.tw/finance/nownews/20261210/index-79688148140097207003.html"
         },
         {
-          "title": "台股收盤翻紅 終場收38976點 台積電跌10元",
-          "url": "https://www.nownews.com/news/6899108"
+          "title": "2026/12/10台股盤後:台積電秒填息收黑(方格子)",
+          "url": "https://vocus.cc/article/6b1a658cfd89780001983648"
+        }
+      ]
+    },
+    {
+      "ticker": "2891",
+      "headline": "中信金傳逾300億併購安泰銀 16日臨董會",
+      "summary": "媒體12/10報導,中信金集團有望以逾300億元併購安泰銀行(宏泰集團持有),擬於12/16召開臨時董事會後宣布,金管會將依法審查;另公告11月自結盈餘。前10月稅後純益685.5億、加計FVOCI約1,488億;法人維持買進、目標價81元、估2027現金股利增至2.85元。726股、帳面約+30%(價沿用12/08收61.7)。",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "title": "國票金澄清媒體報導(內含:中信金擬逾300億娶安泰銀、16日臨董會)(Yahoo)",
+          "url": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E7%A5%A8%E9%87%91-%E6%BE%84%E6%B8%85%E5%AA%92%E9%AB%94%E5%A0%B1%E5%B0%8E-071900539.html"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "headline": "輝達12/7收130.87 延遲10-Q揭內控缺失",
-      "summary": "輝達12/7收130.87(-5.72%),因延遲提交Q3 10-Q並揭露內控重大缺失,UBS/花旗/Baird分別下調目標價至170/190/154美元;加上黃仁勳國會聽證與AI出口管制利空,四個交易日累跌約16%、較10月高點回落約45%。FY27 Q3基本面仍強。共識仍偏多;高波動。27股均價173.12、帳面約-24%。",
-      "date": "2026-12-07",
+      "headline": "輝達12/9收132.82(+2.28%) 補交10-Q",
+      "summary": "輝達12/9收132.82(+2.28%),隨晶片股反彈(美光+11%、超微+4.5%);公司已於Fed決議前壓線補交延遲的Q3 10-Q。先前因延遲申報並揭露內控重大缺失、黃仁勳爭議與AI出口管制利空,較10月高點回落約45%,UBS/花旗/Baird曾下調目標至170/190/154美元。共識仍偏多;高波動。27股均價173.12、帳面約-23%。",
+      "date": "2026-12-09",
       "sources": [
         {
-          "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/"
+          "title": "NVIDIA (NVDA) Stock Quote & History (stockanalysis.com)",
+          "url": "https://stockanalysis.com/stocks/nvda/"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "headline": "美光12/9飆11.1% 庫藏股限制解除",
+      "summary": "美光12/9收739.08(+11.11%),因CHIPS法案對其庫藏股的限制到期、逾350億美元買回授權可動用,帶動當日晶片股同步大漲、成交量約為前日兩倍。12/17將公布2027會計年度首季財報。HBM/DRAM供給偏緊、2027-28供給更緊;共識Strong Buy;高波動。2股均價910.08、帳面約-19%。",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "title": "MU Stock $739: Micron Jumps 11% as Buyback Limit Ends (FinanceFeeds)",
+          "url": "https://financefeeds.com/micron-mu-stock-739-thursday-after-11-percent-buyback-jump-bull-775-bear-665/"
         },
         {
-          "title": "Nasdaq closes 1.5% lower as Nvidia and Tesla lead selloff",
-          "url": "https://invezz.com/news/2026/12/07/nasdaq-closes-1-5-lower-as-nvidia-and-tesla-lead-selloff-ahead-of-fed-rate-decision/"
+          "title": "Micron (MU) Quote (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/quote/MU/"
+        }
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "headline": "超微12/9收437.85(+4.51%) 晶片股反彈",
+      "summary": "超微12/9收437.85(+4.51%),結束晶片股三連跌、隨美光+11%反彈;前一日宣布任命Mark Papermaster為總裁、進行高層改組。基本面強:Q3營收134億美元(+45%)、估Q4營收170億美元(+66%)。共識Strong Buy、均目標約647美元。3股均價509.27、帳面約-14%。",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "title": "AMD Stock Rises 4.5% as Chip Stocks Rally (Dec 9) (Gotrade News)",
+          "url": "https://www.heygotrade.com/en/news/amd-amd-stock-news-december-10-2026/"
+        }
+      ]
+    },
+    {
+      "ticker": "ASTS",
+      "headline": "AST 12/9收26.92 Berenberg降評至持有",
+      "summary": "AST SpaceMobile 12/9收26.92(-0.96%);Berenberg將評等由買進降至持有、目標價由92美元大砍至30美元,並指其為最受發射風險衝擊的太空股(多數簽約發射依賴Blue Origin停飛的New Glenn)。年初至今跌約64%。自12/15起規劃多次衛星發射(次世代BlueBird)。12股均價87.36、帳面約-69%。高波動;觀察中。",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "title": "AST SpaceMobile Falls 4% as Berenberg Flags Launch Risk (24/7 Wall St.)",
+          "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-ast-spacemobile-shares-at-9-just-watched-it-fall-4-as-berenberg-flags-its-launch-risk-heres-whats-left-of-his-18000-gain/"
+        },
+        {
+          "title": "AST SpaceMobile (ASTS) (stockanalysis.com)",
+          "url": "https://stockanalysis.com/stocks/asts/"
+        }
+      ]
+    },
+    {
+      "ticker": "SPCX",
+      "headline": "SpaceX 12/9收137.98(+2.11%) 鎖倉解禁首日",
+      "summary": "SpaceX 12/9收137.98(+2.11%),為180天IPO鎖倉12/8到期後首個完整交易日(約7.98億股解禁、約為IPO釋股的1.25倍);市場消化解禁賣壓與Tesla併購破局後連兩日反彈。仍處熊市區間(較6月高點約-35%)。60股均價181.26、帳面約-24%。高波動;觀察中。",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "title": "SpaceX Stock (SPCX) Rises 2.1% to $137.98 (Dec 9) (Gotrade News)",
+          "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-10-2026/"
         }
       ]
     },
@@ -337,18 +401,6 @@
         {
           "title": "Stock Market Today, December 7, 2026: Tesla and SpaceX End Merger Talks",
           "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026"
-        }
-      ]
-    },
-    {
-      "ticker": "SPCX",
-      "headline": "SpaceX:與特斯拉併購談判破局",
-      "summary": "Tesla與SpaceX於12/7在申報文件中宣布全股換股併購談判破局(估值未達共識),移除市場先前押注的併購溢價題材;另12/8 IPO鎖倉到期、最多約7.98億股解禁為賣壓來源。SPCX 12/7以後確定收盤未取得,帳面沿用12/4收132.01、股價恐已回落。60股均價181.26、帳面約-27%。高波動;觀察中。",
-      "date": "2026-12-07",
-      "sources": [
-        {
-          "title": "US Close Dec 7, 2026: Tesla drops 10.36% on ended SpaceX talks",
-          "url": "https://swingfolio.com/daily/us/2026-12-07/afternoon"
         }
       ]
     },
@@ -377,42 +429,6 @@
       ]
     },
     {
-      "ticker": "MU",
-      "headline": "美光12/7約-6.73% 記憶體股同步回檔",
-      "summary": "美光12/7隨晶片股回檔重挫約6.73%(費半當日-3.96%);前波高盛調升後曾強漲。HBM/DRAM供給偏緊;12/17公布2027會計年度首季財報。共識Strong Buy。2股均價910.08;帳面價沿用12/3收761.10(實際已更低、12/7以後確定收盤未取得)。",
-      "date": "2026-12-07",
-      "sources": [
-        {
-          "title": "Stock Market Today, December 7, 2026 (Micron -6.73%)",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026"
-        }
-      ]
-    },
-    {
-      "ticker": "AMD",
-      "headline": "超微12/4收451.14 AI晶片賣壓",
-      "summary": "超微12/4收451.14(約-8%),隨AI晶片賣壓重挫(12/03曾漲7.1%收490.43);12/7費半再跌3.96%、晶片股續弱(確定收盤未取得、沿用12/04)。基本面仍強:CFO稱2027全公司營收估增逾80%、伺服器營收倍增。共識多為買進。3股均價509.27、帳面約-11%。",
-      "date": "2026-12-04",
-      "sources": [
-        {
-          "title": "AMD Stock Closes 8% Lower at $451.14",
-          "url": "https://en.coinotag.com/amd-stock-closes-8-percent-lower-451-14"
-        }
-      ]
-    },
-    {
-      "ticker": "ASTS",
-      "headline": "AST 12月初約30 BlueBird接力發射",
-      "summary": "AST SpaceMobile 12/03約30.39(較前波23.27回升)、其後隨大盤回檔(12/07以後確定收盤未取得、沿用12/03)。自12/15起規劃多次衛星發射(次世代BlueBird 6於印度發射)。12股均價87.36、帳面仍約-65%。高波動;共識Buy。",
-      "date": "2026-12-03",
-      "sources": [
-        {
-          "title": "AST SpaceMobile extends rebound to $30.39",
-          "url": "https://journalarta.com/en/2026/12/04/ast-spacemobile-extends-rebound-to-30-39-with-36-89-in-focus/"
-        }
-      ]
-    },
-    {
       "ticker": "VT",
       "headline": "全球股市ETF 近月回檔",
       "summary": "VT沿用12/1收152.25;12/7美股 S&P500 -1.02%、全球股市回檔,實際略低(確定收盤未取得)。分散全球逾萬檔、費用率0.06%、長期核心配置。60股均價158.81、帳面約-4%。",
@@ -435,18 +451,6 @@
           "url": "https://tw.stock.yahoo.com/news/%E4%BB%8A%E5%B9%B4%E7%87%9F%E6%94%B6%E5%B0%87%E9%81%9465%E5%84%84%E7%BE%8E%E5%85%83-%E5%9C%8B%E5%B7%A8-%E4%BB%A5%E5%85%AC%E5%91%8A%E7%82%BA%E6%BA%96-033300976.html"
         }
       ]
-    },
-    {
-      "ticker": "2891",
-      "headline": "中信金 法人逆勢喊買 目標價81元",
-      "summary": "中信金價沿用12/07收61.5;12/6~7公告子公司台灣人壽發生資通安全事件,另公告中信銀授信資產轉讓(USD 10M予Cathay Bank)。法人維持買進、目標價由77調升至81元、估2027現金股利增至2.85元;前10月稅後純益685.5億、加計FVOCI約1,488億。726股、帳面約+29%。",
-      "date": "2026-12-07",
-      "sources": [
-        {
-          "title": "中信金遭投信連7砍能撿便宜?法人逆勢喊買估明年配息2.85元",
-          "url": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E9%87%91%E9%81%AD%E6%8A%95%E4%BF%A1%E9%80%A37%E7%A0%8D%E8%83%BD%E6%92%BF%E4%BE%BF%E5%AE%9C-%E6%B3%95%E4%BA%BA%E9%80%86%E5%8B%A2%E5%96%8A%E8%B2%B7-055450443.html"
-        }
-      ]
     }
   ],
   "summary": {
@@ -454,11 +458,11 @@
     "usTotal": 35862.27,
     "twCount": 9,
     "usCount": 9,
-    "twMarketValue": 4160430.56,
-    "usMarketValue": 30139.4,
-    "twUnrealizedPnL": 432927.03,
-    "usUnrealizedPnL": -5722.87,
-    "twReturnPct": 11.61,
-    "usReturnPct": -15.96
+    "twMarketValue": 4120264.3,
+    "usMarketValue": 30186.21,
+    "twUnrealizedPnL": 392760.77,
+    "usUnrealizedPnL": -5676.06,
+    "twReturnPct": 10.54,
+    "usReturnPct": -15.83
   }
 }
